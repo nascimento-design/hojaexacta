@@ -1,0 +1,23 @@
+# Hoja Exacta
+
+> Libros prácticos de Excel en español neutro, de Luiz Paulo Gonçalves do Nascimento (LPGN Books), válidos para España y México. Cada libro incluye una hoja de cálculo de práctica editable, con el enlace de descarga dentro del libro, cerca del final. Los ocho títulos están en preparación final: lanzamiento próximo en Amazon, con Kindle Unlimited previsto. Todavía no están a la venta.
+
+## Libros, lanzamiento próximo en Amazon
+
+- Excel con Copilot Volumen 1: Cómo usar Copilot en Excel, con prompts de Copilot para Excel, fórmulas y tablas para principiantes y una hoja de cálculo de práctica editable. Precio de lanzamiento previsto: 6,99 euros en amazon.es, equivalente en amazon.com.mx. Primeros pasos con Microsoft 365 Copilot en Excel, prompts para tareas reales, ejercicios y hoja de práctica.
+- Excel con Copilot Volumen 2: Análisis de datos y visualización con IA, con prompts de Copilot para Excel, gráficos, dashboards y una hoja de cálculo de práctica editable. Precio de lanzamiento previsto: 6,99 euros. Limpieza de datos, análisis y visualización con Copilot, ejercicios y hoja de práctica.
+- Excel con Copilot Volumen 3: Ingeniería de prompts y dominio profesional, con prompts de Copilot para Excel, automatización y una hoja de cálculo de práctica editable. Precio de lanzamiento previsto: 6,99 euros. Ingeniería de prompts, automatización y flujos profesionales con Copilot.
+- Dashboards profesionales en Excel: Crea plantillas de dashboard en Excel para ventas, finanzas, inventario y marketing, con indicadores KPI, gráficos y un libro de trabajo editable. Precio de lanzamiento previsto: 4,99 euros. Cuadro de mando en España, tablero de control en América Latina: fundamentos, fórmulas, gráficos y plantillas listas.
+- Control de inventario en Excel: Hoja de cálculo completa con alertas automáticas para organizar productos, registrar entradas y salidas y no quedarte sin lo que vendes. Precio de lanzamiento previsto: 4,99 euros. Registro de productos, entradas y salidas, alertas de inventario bajo e informes.
+- Control de ventas en Excel: Organiza tus ventas, sigue tus metas y calcula comisiones de forma práctica, con registro de ventas, ranking y dashboard. Precio de lanzamiento previsto: 4,99 euros.
+- Control financiero personal en Excel: Aprende a controlar gastos, planificar tu presupuesto y organizar deudas con hojas de cálculo prácticas. Precio de lanzamiento previsto: 4,99 euros.
+- Excel para principiantes: Aprende a crear hojas de cálculo, usar fórmulas y organizar tu rutina desde cero. Precio de lanzamiento previsto: 4,99 euros.
+
+## Sobre el autor
+
+Luiz Paulo Gonçalves do Nascimento es biólogo, usa Excel en la investigación científica y en su trabajo profesional, y enseña herramientas digitales. Sus libros convierten temas técnicos en explicaciones claras paso a paso, con ejercicios y hojas editables.
+
+## Enlaces
+
+- Sitio: https://nascimento-design.github.io/hojaexacta/
+- Privacidad: https://nascimento-design.github.io/hojaexacta/privacy.html
